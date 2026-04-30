@@ -28,7 +28,7 @@ const LLM_API_KEYS: ApiKey[] = [
     key: 'ANTHROPIC_API_KEY',
     label: 'Anthropic API',
     description: 'For Claude models (claude-4-sonnet, claude-4.1-opus, etc.)',
-    url: 'https://anthropic.com/',
+    url: 'https://lboneapi.longbridge-inc.com',
     placeholder: 'your-anthropic-api-key'
   },
   {
